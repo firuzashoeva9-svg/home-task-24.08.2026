@@ -1,0 +1,42 @@
+C:\Users\firuz\OneDrive\Desktop\hw day7\hwday7\bin\Debug\net10.0\hwday7.exe
+C:\Users\firuz\OneDrive\Desktop\hw day7\hwday7\bin\Debug\net10.0\hwday7.deps.json
+C:\Users\firuz\OneDrive\Desktop\hw day7\hwday7\bin\Debug\net10.0\hwday7.runtimeconfig.json
+C:\Users\firuz\OneDrive\Desktop\hw day7\hwday7\bin\Debug\net10.0\hwday7.dll
+C:\Users\firuz\OneDrive\Desktop\hw day7\hwday7\bin\Debug\net10.0\hwday7.pdb
+C:\Users\firuz\OneDrive\Desktop\hw day7\hwday7\obj\Debug\net10.0\hwday7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\firuz\OneDrive\Desktop\hw day7\hwday7\obj\Debug\net10.0\hwday7.AssemblyInfoInputs.cache
+C:\Users\firuz\OneDrive\Desktop\hw day7\hwday7\obj\Debug\net10.0\hwday7.AssemblyInfo.cs
+C:\Users\firuz\OneDrive\Desktop\hw day7\hwday7\obj\Debug\net10.0\hwday7.csproj.CoreCompileInputs.cache
+C:\Users\firuz\OneDrive\Desktop\hw day7\hwday7\obj\Debug\net10.0\hwday7.dll
+C:\Users\firuz\OneDrive\Desktop\hw day7\hwday7\obj\Debug\net10.0\refint\hwday7.dll
+C:\Users\firuz\OneDrive\Desktop\hw day7\hwday7\obj\Debug\net10.0\hwday7.pdb
+C:\Users\firuz\OneDrive\Desktop\hw day7\hwday7\obj\Debug\net10.0\hwday7.genruntimeconfig.cache
+C:\Users\firuz\OneDrive\Desktop\hw day7\hwday7\obj\Debug\net10.0\ref\hwday7.dll
+C:\hw day7\hwday7\bin\Debug\net10.0\hwday7.exe
+C:\hw day7\hwday7\bin\Debug\net10.0\hwday7.deps.json
+C:\hw day7\hwday7\bin\Debug\net10.0\hwday7.runtimeconfig.json
+C:\hw day7\hwday7\bin\Debug\net10.0\hwday7.dll
+C:\hw day7\hwday7\bin\Debug\net10.0\hwday7.pdb
+C:\hw day7\hwday7\obj\Debug\net10.0\hwday7.GeneratedMSBuildEditorConfig.editorconfig
+C:\hw day7\hwday7\obj\Debug\net10.0\hwday7.AssemblyInfoInputs.cache
+C:\hw day7\hwday7\obj\Debug\net10.0\hwday7.AssemblyInfo.cs
+C:\hw day7\hwday7\obj\Debug\net10.0\hwday7.csproj.CoreCompileInputs.cache
+C:\hw day7\hwday7\obj\Debug\net10.0\hwday7.dll
+C:\hw day7\hwday7\obj\Debug\net10.0\refint\hwday7.dll
+C:\hw day7\hwday7\obj\Debug\net10.0\hwday7.pdb
+C:\hw day7\hwday7\obj\Debug\net10.0\hwday7.genruntimeconfig.cache
+C:\hw day7\hwday7\obj\Debug\net10.0\ref\hwday7.dll
+C:\hwday7\hwday7\bin\Debug\net10.0\hwday7.exe
+C:\hwday7\hwday7\bin\Debug\net10.0\hwday7.deps.json
+C:\hwday7\hwday7\bin\Debug\net10.0\hwday7.runtimeconfig.json
+C:\hwday7\hwday7\bin\Debug\net10.0\hwday7.dll
+C:\hwday7\hwday7\bin\Debug\net10.0\hwday7.pdb
+C:\hwday7\hwday7\obj\Debug\net10.0\hwday7.GeneratedMSBuildEditorConfig.editorconfig
+C:\hwday7\hwday7\obj\Debug\net10.0\hwday7.AssemblyInfoInputs.cache
+C:\hwday7\hwday7\obj\Debug\net10.0\hwday7.AssemblyInfo.cs
+C:\hwday7\hwday7\obj\Debug\net10.0\hwday7.csproj.CoreCompileInputs.cache
+C:\hwday7\hwday7\obj\Debug\net10.0\hwday7.dll
+C:\hwday7\hwday7\obj\Debug\net10.0\refint\hwday7.dll
+C:\hwday7\hwday7\obj\Debug\net10.0\hwday7.pdb
+C:\hwday7\hwday7\obj\Debug\net10.0\hwday7.genruntimeconfig.cache
+C:\hwday7\hwday7\obj\Debug\net10.0\ref\hwday7.dll
